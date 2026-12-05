@@ -24,13 +24,15 @@ The engine enforces positive integer ticks, `bid < ask`, no crossed book, no sel
 ## 5. Empirical Benchmarks and Metrics
 Canonical run: Python 3.12.6, macOS environment, 3,000 steps/run, seeds 101, 202, 303, 404, 505. PnL is mean final equity. Sharpe/Sortino use per-step equity differences without external annualization. Max drawdown is running peak minus equity. Markout is 5-step volume-weighted maker-side signed move. Maker volume counts filled maker quantity. p99 latency is the percentile of measured quote-generation time in microseconds, not exchange network latency.
 
-Scenario	Sentinel PnL	Sharpe	MaxDD	Markout	Maker Vol	Max |Inv|	p99 µs
-Normal	+322.74	+32.68	1.36	+2.054	10529	34	49.13
-Toxic surge	+420.66	+32.94	2.23	+1.892	14427	31	43.94
-Spoofing	+325.62	+32.91	1.42	+1.934	11056	26	48.56
-Flash crash	+317.93	+9.25	32.04	+1.690	11451	28	41.46
-Latency	+191.38	+12.99	10.03	+1.263	10225	66	64.63
-H2H	-56.12	-3.06	65.69	-1.027	15157	63	55.36
+| Scenario      | Sentinel PnL | Sharpe | MaxDD | Markout | Maker Vol | Max \|Inv\| | p99 (µs) |
+|---------------|-------------:|-------:|------:|--------:|----------:|-----------:|---------:|
+| Normal        | +322.74      | +32.68 | 1.36  | +2.054  | 10529     | 34         | 49.13    |
+| Toxic surge   | +420.66      | +32.94 | 2.23  | +1.892  | 14427     | 31         | 43.94    |
+| Spoofing      | +325.62      | +32.91 | 1.42  | +1.934  | 11056     | 26         | 48.56    |
+| Flash crash   | +317.93      | +9.25  | 32.04 | +1.690  | 11451     | 28         | 41.46    |
+| Latency       | +191.38      | +12.99 | 10.03 | +1.263  | 10225     | 66         | 64.63    |
+| H2H           | -56.12       | -3.06  | 65.69 | -1.027  | 15157     | 63         | 55.36    |
+
 
 All 30 seed/scenario results reported zero RiskGuard violations.
 
