@@ -35,7 +35,7 @@ H2H	-56.12	-3.06	65.69	-1.027	15157	63	55.36
 All 30 seed/scenario results reported zero RiskGuard violations.
 
 ## 6. Trade-Off Analysis and Scalability
-SentinelMM spends extra microseconds on fair-value, spoof, toxicity and risk processing, producing p99 quote-generation latency of 18–29 µs versus roughly 3–6 µs for baselines. This remains sub-millisecond and is justified by lower inventory/exposure; throughput above 10× is limited by Python objects and deque cancellation, not matching logic. The smallest scale-up is batched snapshot updates and indexed intrusive LOB nodes; Rust/C++/Cython matching would require preserving the same deterministic accounting invariants.
+SentinelMM spends additional processing time on fair-value estimation, spoof detection, toxicity analysis, and risk management, resulting in p99 quote-generation latency ranging from 41.46 µs to 64.63 µs across the evaluated scenarios. Despite this additional processing overhead, latency remains well below one millisecond while providing improved inventory and exposure control. Throughput scaling beyond 10× is primarily constrained by Python object overhead and deque-based cancellation rather than matching logic. The smallest practical optimization would involve batched snapshot updates and indexed intrusive LOB nodes. Moving matching operations to Rust, C++, or Cython would require preserving the same deterministic accounting invariants.
 
 ## 7. AI Assistance Audit Log
 8. AI Assistance Audit Log
