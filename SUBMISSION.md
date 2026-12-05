@@ -5,7 +5,7 @@
 **Institution:** Anna University – College of Engineering, Guindy  
 **Roll Number:** 2022239016  
 **GitHub Repository Link:** https://github.com/DhanushK-27/Yubi_Assignment  
-**Target Commit Hash:** `ab9a0202f2e64dc8a19575e44838bfcae340c981`
+**Target Commit Hash:** `da17d32ab10d2e72c5d49674e336f4c7cc4cd223`
 
 ## 1. Problem Definition
 A market maker must earn spread while adverse selection, spoofing, latency arbitrage and flash crashes can exhaust inventory or distort fair value. The system must remain deterministic and preserve explicit inventory, accounting and matching invariants.
