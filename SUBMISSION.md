@@ -1,9 +1,11 @@
-**Submission Header:** Problem 3 – Adversarial Market-Making Agent
-**Candidate Name:** Dhanush K.
-**Institution:** Anna University – College of Engineering, Guindy
-**Roll Number:** 2022239016
-**GitHub Repository Link:** https://github.com/DhanushK-27/Adversarial-Market-Making-Agent
-**Target Commit Hash:** 76cd16a197f81b6773bc5e6ecef34313ab03c1af
+
+
+**Problem:** Problem 3 – Adversarial Market-Making Agent  
+**Candidate Name:** Dhanush K.  
+**Institution:** Anna University – College of Engineering, Guindy  
+**Roll Number:** 2022239016  
+**GitHub Repository Link:** https://github.com/DhanushK-27/Yubi_Assignment  
+**Target Commit Hash:** `ab9a0202f2e64dc8a19575e44838bfcae340c981`
 
 ## 1. Problem Definition
 A market maker must earn spread while adverse selection, spoofing, latency arbitrage and flash crashes can exhaust inventory or distort fair value. The system must remain deterministic and preserve explicit inventory, accounting and matching invariants.
