@@ -62,4 +62,4 @@ Engineering Fixes:
 These corrections improved spoof-detection accuracy, fair-value responsiveness, and execution safety.
 
 ## 8. Reproducibility and Handoff
-Run `make run`; run `make test`; Docker uses `sentinel-amm:latest` with the same 3000-step/5-seed command. Candidate roll number and GitHub URL were not available and are not invented. Insert them in this header and add the final commit SHA before submission.
+Run `make run`; run `make test`; Docker uses `sentinel-amm:latest` with the same 3000-step/5-seed command. 
